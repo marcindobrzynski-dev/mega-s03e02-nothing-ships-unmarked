@@ -15,6 +15,37 @@
       "id": "IN-3998",
       "from": "support",
       "text": "Ticket: the 'today' button is missing from week view on phones."
+    },
+    {
+      "id": "IN-6669",
+      "from": "support",
+      "text": "Ticket: the client's logo is stretched in the booking confirmation email, and the 'Add to calendar' link in the same email opens a blank page.",
+      "reporter": "merged by tove · 2 reports"
+    },
+    {
+      "id": "IN-2743",
+      "from": "support",
+      "text": "Ticket: hovering over a booking in week view shows its time but not who booked it."
+    },
+    {
+      "id": "IN-3104",
+      "from": "support",
+      "text": "Ticket: the bookings list can only be searched by name. Staff want to search by booking reference too."
+    },
+    {
+      "id": "IN-6881",
+      "from": "support",
+      "text": "Ticket: the slot list on the booking page only shows when a slot starts. Customer wants the end time too."
+    },
+    {
+      "id": "IN-5355",
+      "from": "support",
+      "text": "Ticket: the date picker on the booking page cannot be used with the keyboard alone."
+    },
+    {
+      "id": "IN-2880",
+      "from": "support",
+      "text": "Ticket: a studio in Berlin says the calendar starts the week on Sunday. Their staff expect Monday."
     }
   ]
 }

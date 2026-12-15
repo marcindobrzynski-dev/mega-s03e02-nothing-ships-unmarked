@@ -11,6 +11,31 @@
       "from": "client",
       "text": "Our payroll import reads the dates in your CSV export as month first, mm/dd, the way they come today. Please do not flip them to day first under us.",
       "reporter": "ilse · studio · auckland"
+    },
+    {
+      "id": "IN-3339",
+      "from": "client",
+      "text": "Our booking page shows only the start time of each class. Could it show when the class ends as well?"
+    },
+    {
+      "id": "IN-5510",
+      "from": "client",
+      "text": "URGENT: many of our patients are older. We need a larger text setting on the booking page this week."
+    },
+    {
+      "id": "IN-2447",
+      "from": "client",
+      "text": "We told all our patients to allow mail from bookings@ so reminders don't land in spam. Please don't change that address."
+    },
+    {
+      "id": "IN-2158",
+      "from": "client",
+      "text": "People who booked with us can't cancel: the link in their confirmation email sends them to a login page."
+    },
+    {
+      "id": "IN-3744",
+      "from": "client",
+      "text": "Could the day view get a print button? Our front desk prints the day's bookings every morning."
     }
   ]
 }
