@@ -79,3 +79,11 @@ Ask before any `gh` write or push; check which gh account is active first (`gh a
 On GitHub: `key:`, `sources:`, `blocked-by:`, `duplicate-of:` are lines at the top of the body; status →
 open / closed as completed (done) / closed as not planned / duplicate; `obsolete` and `contradicts-spec`
 → labels `reason:obsolete`, `reason:contradicts-spec` (README "On GitHub").
+
+```
+node .agents/skills/triage/publish-gh.mjs --repo <owner/name> --dry-run   # show the plan, write nothing
+node .agents/skills/triage/publish-gh.mjs --repo <owner/name>             # create labels and issues
+```
+
+Re-running skips every issue whose body already carries its `key:` line. Afterwards hand in
+`gh issue list --state all --limit 500 --json number,title,state,stateReason,labels,body`.
