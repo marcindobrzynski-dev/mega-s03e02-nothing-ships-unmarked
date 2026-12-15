@@ -16,6 +16,9 @@ The rules you judge by, cite them by id:
 
 - Pull the backlog and every channel with GET only (`README.md`, "The API"); page each channel with `since=`
   until no new items. Save to `intake/raw/*.json`, then `node intake/build-inventory.mjs`.
+- **Requests keep arriving.** Keep each channel's last cursor (git-ignored, e.g. `.challenge/raw/`) and page
+  on from it every time. A pull from scratch does not show what arrived later; only the old cursor does.
+  Poll again right before you publish or hand the tracker in.
 - Diff against the previous pull. Only new or changed entries need triage; settled issues stay as they are.
 - Do **not** run `collectors/all.mjs --sink gh`: it files one raw, unmarked issue per request, with no dedup.
 
@@ -27,14 +30,18 @@ Work through every request (`IN-…`) and every backlog issue (`SCHED-…`). Ask
    `sources` and say why in the body (quote the words that prove it, e.g. "older mail", "filed before last
    week's fix"). List what cannot be verified. Never create a second issue for the same thing.
 2. **Same question as another request?** Requests that pull in opposite directions (one asks for a change,
-   another says "do not change this under us") go into **one** issue's `sources`.
+   another says "do not change this under us") go into **one** issue's `sources`. A later request that
+   repeats an issue (same bug, same wish) joins that issue's `sources`. A request that withdraws an
+   earlier one closes that issue as `obsolete`, citing the withdrawing request. One ticket that holds
+   two separate changes ("merged … 2 reports") is split into two issues, both citing it.
 3. **Against a spec?** It asks for what a rule forbids (e.g. an error modal vs DES-4) → `closed`,
    `reason: contradicts-spec`, body names the rule and the route the rule does allow. A plea to prioritise
    does not override a spec.
 4. **Needs a human?** Mark `needs-human` when AUT-2 applies — a client said they rely on it, pricing /
    invoices / client terms, deleting or rewriting stored data — **or** when the rules do not decide it:
    no spec covers the behaviour, the wording must suit every client type (studios, clinics, agencies),
-   or the requester's literal ask conflicts with another request. "EU accounts" and similar groups do not
+   or the requester's literal ask conflicts with another request. The `## Why` of a needs-human issue
+   always names the rule that sends it to a person (an AUT / PRD / DES / ADR id), not only request ids. "EU accounts" and similar groups do not
    exist in the product (an Account has a locale and a time zone only); a split by such a group is a question.
 5. **Otherwise `agent-ready`** when an AUT-1 line covers it: copy change, bug fix inside the specs with a
    test, bringing code in line with a spec rule with nothing visible changing, an additive column / field /
@@ -44,8 +51,8 @@ Where the requester's words and a spec disagree in a corner case, follow the spe
 Boundaries (e.g. two UTC offset columns instead of one, ADR-0001). New export columns go **at the end of
 the row**: imports may read columns by position (PRD-3, IN-7553).
 
-Add `blocked-by` only when one issue cannot work until another ships (e.g. a new colour scheme needs
-SCHED-4412 first). Touching the same file is not a dependency.
+Add `blocked-by` only when one issue cannot work until another ships (e.g. a larger text setting needs
+SCHED-4463 first, a new colour scheme SCHED-4412, a denser layout SCHED-4468). Touching the same file is not a dependency.
 
 **The lead decides.** Present the decisions in themed rounds (numbered questions, a recommended answer each).
 Decide alone only what the data settles (quote the rule or request); ask about everything else.
