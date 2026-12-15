@@ -1,0 +1,16 @@
+{
+  "channel": "mail",
+  "items": [
+    {
+      "id": "IN-8743",
+      "from": "finance",
+      "text": "Forwarding an older mail from our accountant: the invoices only show the gross amount. Please list net and tax as well."
+    },
+    {
+      "id": "IN-7553",
+      "from": "client",
+      "text": "Our payroll import reads the dates in your CSV export as month first, mm/dd, the way they come today. Please do not flip them to day first under us.",
+      "reporter": "ilse · studio · auckland"
+    }
+  ]
+}

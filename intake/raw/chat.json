@@ -1,0 +1,30 @@
+{
+  "channel": "chat",
+  "items": [
+    {
+      "id": "IN-6181",
+      "from": "product",
+      "text": "send reminder emails from no-reply@ instead of bookings@. the replies just pile up."
+    },
+    {
+      "id": "IN-8329",
+      "from": "product",
+      "text": "rename the 'Cancel' button on the booking page to 'Cancel booking'. people think it closes the dialog."
+    },
+    {
+      "id": "IN-6884",
+      "from": "analytics",
+      "text": "the CSV export breaks when a client name has a comma in it. the columns shift by one from there."
+    },
+    {
+      "id": "IN-6812",
+      "from": "product",
+      "text": "rename 'group slot' to 'class' everywhere on the booking page. it reads friendlier."
+    },
+    {
+      "id": "IN-3281",
+      "from": "product",
+      "text": "when a booking fails, put a big red box over the page that people have to click away, so nobody misses it. this one is from me, please prioritise."
+    }
+  ]
+}

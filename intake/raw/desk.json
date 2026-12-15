@@ -1,0 +1,20 @@
+{
+  "channel": "desk",
+  "items": [
+    {
+      "id": "IN-4913",
+      "from": "support",
+      "text": "Ticket: EU accounts want the dates in the CSV export as dd/mm, not mm/dd. Should be a one-line change."
+    },
+    {
+      "id": "IN-3993",
+      "from": "support",
+      "text": "Ticket from the old queue, filed before last week's date fix: users in Germany typed 03/04 for a booking date and got 4 March instead of 3 April."
+    },
+    {
+      "id": "IN-3998",
+      "from": "support",
+      "text": "Ticket: the 'today' button is missing from week view on phones."
+    }
+  ]
+}
