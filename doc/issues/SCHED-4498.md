@@ -2,7 +2,8 @@
 key: SCHED-4498
 title: "confirmation email: the cancel link opens the login page"
 status: open
-labels: [agent-ready, from:support]
+labels: [agent-ready, from:support, from:client]
+sources: [IN-2158]
 ---
 
 ## Intent
